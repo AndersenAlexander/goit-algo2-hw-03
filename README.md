@@ -1,18 +1,5 @@
 # Homework on the topic "Graphs and Trees"
 
-Congratulations 🌞
-
-The homework will consist of two independent tasks. You will practice using the
-maximum flow algorithm to model logistics networks, analyzing optimal routes for
-product flows and identifying network constraints. In addition, you will try to
-compare the performance of the `OOBTree` and `dict` data structures for range
-queries, determining the effectiveness of each in storing and accessing large
-amounts of data.
-
-Ready? Then let's get to work!
-
-Good luck! 😎
-
 ## Task 1. Applying the maximum flow algorithm to product logistics
 
 Develop a program to model a flow network for product logistics from warehouses
